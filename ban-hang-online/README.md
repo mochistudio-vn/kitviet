@@ -8,7 +8,7 @@ Bộ skill và agent cho người bán trên Shopee, TikTok Shop, Lazada, Facebo
 
 | Skill | Trợ lý (agent) | Luồng làm việc | Xuất file | Nền tảng |
 |---|---|---|---|---|
-| 36 | 14 | 5 | Word · Excel · PDF · PowerPoint | Claude Code · Claude web/Desktop · ChatGPT Codex |
+| 40 | 14 | 5 | Word · Excel · PDF · PowerPoint | Claude Code · Claude web/Desktop · ChatGPT Codex |
 
 **Mở file `HUONG-DAN.html` bằng trình duyệt** để xem hướng dẫn có hình minh họa và ví dụ thực tế.
 
@@ -80,6 +80,10 @@ Tên gọi theo nền tảng: Claude Code dùng `kv:<tên>`, Claude web và Code
 | Ý tưởng và kịch bản video TikTok, Shopee Video, Reels quay bằng điện thoại | `kv:y-tuong-video-ngan-ban-hang` |
 | Tin nhắn trả lời khách hỏi giá, xử lý từ chối, xác nhận đơn qua inbox và Zalo | `kv:chot-don-inbox-zalo` |
 | Viết caption TikTok Shop, kịch bản livestream, trả lời bình luận theo giọng Gen Z vừa liều, kèm giải nghĩa từ lóng | `kv:viet-giong-gen-z` |
+| Đăng bài đã duyệt lên Facebook Page (Meta Business Suite) hoặc trang cá nhân, xem trước rồi mới bấm Đăng | `kv:dang-bai-facebook` |
+| Đăng bài ảnh, nhiều ảnh lên Instagram: kiểm ảnh, chú thích, hashtag, xem trước rồi mới Chia sẻ | `kv:dang-bai-instagram` |
+| Đăng bài, chuỗi bài lên Threads trong 500 ký tự, xem trước rồi mới Đăng | `kv:dang-bai-threads` |
+| Đăng bài lên X với cách đếm ký tự của X (chữ có dấu tính 2), xem trước rồi mới Đăng | `kv:dang-bai-x` |
 
 ### Chăm sóc khách
 
@@ -141,6 +145,8 @@ Tên gọi theo nền tảng: Claude Code dùng `kv:<tên>`, Claude web và Code
 | Audit gian hàng 5 nhóm, chấm điểm có bằng chứng, việc ưu tiên 30 ngày | `kv:kiem-tra-suc-khoe-gian-hang` |
 | Thống nhất mã SKU và tên phân loại giữa các sàn, bảng đổi mã cũ - mới | `kv:chuan-hoa-danh-muc-sku` |
 | Tin tự động, trả lời nhanh, cây rẽ nhánh và điểm chuyển người thật cho chat sàn, Fanpage, Zalo OA | `kv:kich-ban-cskh-tu-dong-shop` |
+| Duyệt cả lịch một lần, đăng lần lượt có giãn cách, dừng khi gặp checkpoint, chạy tiếp khi gián đoạn | `kv:dang-bai-hang-loat` |
+| Mở lại bài đã đăng xác nhận hiển thị đúng, ghi tương tác mốc 24 giờ, tổng hợp theo nền tảng | `kv:kiem-tra-bai-da-dang` |
 
 Mỗi skill Free đều có mục **"Bản Pro có thêm"** ở cuối file cho biết bản Pro làm sâu hơn những gì. Xem tại https://mochistudio.io.vn/sources/kit-viet-pro-vinh-vien
 

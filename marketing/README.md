@@ -8,7 +8,7 @@ Bộ skill cho người làm content và marketing ở Việt Nam: nghiên cứu
 
 | Skill | Trợ lý (agent) | Luồng làm việc | Xuất file | Nền tảng |
 |---|---|---|---|---|
-| 43 | 15 | 6 | Word · Excel · PDF · PowerPoint | Claude Code · Claude web/Desktop · ChatGPT Codex |
+| 47 | 15 | 6 | Word · Excel · PDF · PowerPoint | Claude Code · Claude web/Desktop · ChatGPT Codex |
 
 **Mở file `HUONG-DAN.html` bằng trình duyệt** để xem hướng dẫn có hình minh họa và ví dụ thực tế.
 
@@ -86,6 +86,10 @@ Tên gọi theo nền tảng: Claude Code dùng `kv:<tên>`, Claude web và Code
 |---|---|
 | Tiêu đề, ảnh bìa video/blog nhiều phương án, đếm ký tự, cặp thử A/B | `kv:toi-uu-tieu-de-thumbnail` |
 | Lịch đăng tuần tới giờ và bộ trả lời bình luận, inbox có quy tắc chuyển cấp | `kv:lich-dang-tra-loi-binh-luan` |
+| Đăng bài đã duyệt lên Facebook Page (Meta Business Suite) hoặc trang cá nhân, xem trước rồi mới bấm Đăng | `kv:dang-bai-facebook` |
+| Đăng bài ảnh, nhiều ảnh lên Instagram: kiểm ảnh, chú thích, hashtag, xem trước rồi mới Chia sẻ | `kv:dang-bai-instagram` |
+| Đăng bài, chuỗi bài lên Threads trong 500 ký tự, xem trước rồi mới Đăng | `kv:dang-bai-threads` |
+| Đăng bài lên X với cách đếm ký tự của X (chữ có dấu tính 2), xem trước rồi mới Đăng | `kv:dang-bai-x` |
 
 ### Quảng cáo và chuyển đổi
 
@@ -156,6 +160,9 @@ Tên gọi theo nền tảng: Claude Code dùng `kv:<tên>`, Claude web và Code
 | Ra mắt sản phẩm 4 tuần, mỗi tuần một bộ nội dung qua đủ thu thập - soạn - 4 cổng soát | `kv:day-chuyen-ra-mat-san-pham-4-tuan` |
 | Đọc số ads -> tìm mẫu thắng có kiểm định -> viết vòng biến thể mới -> soát thống kê và claim | `kv:day-chuyen-toi-uu-sau-chien-dich` |
 | Làm trọn bộ bài cả tuần cho mọi kênh, đã qua soát giọng và claim, kèm lịch đăng | `kv:day-chuyen-noi-dung-tuan` |
+| Duyệt cả lịch một lần, đăng lần lượt có giãn cách, dừng khi gặp checkpoint, chạy tiếp khi gián đoạn | `kv:dang-bai-hang-loat` |
+| Mở lại bài đã đăng xác nhận hiển thị đúng, ghi tương tác mốc 24 giờ, tổng hợp theo nền tảng | `kv:kiem-tra-bai-da-dang` |
+| Dây chuyền gom bài -> chỉnh bản từng nền tảng -> soát trước đăng -> đăng -> kiểm tra sau đăng | `kv:day-chuyen-dang-bai` |
 
 Mỗi skill Free đều có mục **"Bản Pro có thêm"** ở cuối file cho biết bản Pro làm sâu hơn những gì. Xem tại https://mochistudio.io.vn/sources/kit-viet-pro-vinh-vien
 
@@ -253,6 +260,7 @@ Việc nhiều khâu chạy theo `kv:dieu-phoi-day-chuyen`: tạo thư mục `.k
 | Luồng làm việc mẫu | 3-5 | Thêm 2-3 luồng chuyên sâu |
 | Cập nhật và hỗ trợ | Cộng đồng | Ưu tiên, cập nhật theo quy định mới |
 
+- ⭐ 7 skill mới đăng bài tự động qua chrome-devtools-mcp: dang-bai-facebook (Page và cá nhân), dang-bai-instagram, dang-bai-threads, dang-bai-x, đăng hàng loạt theo lịch có giãn cách, dừng khi gặp checkpoint, đo tương tác 24 giờ
 - ⭐ 14 skill chỉ có ở Pro: kế hoạch quý có ngân sách, phân bổ ngân sách kênh, A/B test có kiểm định, cohort khách hàng, báo cáo CEO, làm mới bài SEO cũ, khủng hoảng mạng xã hội, duyệt nhiều cấp, nội dung theo phễu, KOL theo ngân sách, email theo hành vi, ma trận giọng đa kênh và 2 dây chuyền mới
 - ⭐ 2 dây chuyền mới (ra mắt 4 tuần, tối ưu sau chiến dịch) cùng 5 agent mới, trong đó 3 cổng soát: bản quyền hình ảnh - nhạc, dữ liệu cá nhân trong form - email, thống kê A/B
 - ⭐ 24 script Python chạy ngay, không cần cài thêm: đếm ký tự và xuất CSV ads, sinh 50 biến thể, đọc file xuất Meta/TikTok/Google, đối chiếu đơn thực, kiểm định A/B, cohort, phân bổ ngân sách, so 2 kỳ Search Console, gom nhóm hàng nghìn bình luận...

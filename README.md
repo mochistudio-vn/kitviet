@@ -30,8 +30,8 @@ Mỗi bộ có 30–50 skill (gồm 18 kỹ năng nền dùng chung) và 12–15
 |---|:-:|:-:|:-:|---|---|
 | **Kế toán - Thuế**<br><sub>Đối chiếu nhanh, số liệu có nguồn, không bịa một đồng - để kế toán ký với cái đầu nhẹ.</sub> | 40 | 14 | 6 | `kv-ke-toan@kitviet`<br>`kitviet init ke-toan` | [Hướng dẫn](ke-toan/HUONG-DAN.html) · [README](ke-toan/README.md) |
 | **Nhân sự - Tuyển dụng**<br><sub>Tuyển đúng người, đối xử công bằng, giữ kín dữ liệu - từ JD tới ngày làm việc cuối.</sub> | 35 | 13 | 5 | `kv-nhan-su@kitviet`<br>`kitviet init nhan-su` | [Hướng dẫn](nhan-su/HUONG-DAN.html) · [README](nhan-su/README.md) |
-| **Marketing - Content**<br><sub>Ra nội dung đủ kênh mỗi tuần, đúng giọng thương hiệu, không dính claim cấm.</sub> | 43 | 15 | 6 | `kv-marketing@kitviet`<br>`kitviet init marketing` | [Hướng dẫn](marketing/HUONG-DAN.html) · [README](marketing/README.md) |
-| **Bán hàng online - Thương mại điện tử**<br><sub>Lên sản phẩm chuẩn sàn, tính giá không lỗ, chăm khách không hứa quá - bằng tiếng Việt, theo đúng cách shop Việt đang bán.</sub> | 36 | 14 | 5 | `kv-ban-hang-online@kitviet`<br>`kitviet init ban-hang-online` | [Hướng dẫn](ban-hang-online/HUONG-DAN.html) · [README](ban-hang-online/README.md) |
+| **Marketing - Content**<br><sub>Ra nội dung đủ kênh mỗi tuần, đúng giọng thương hiệu, không dính claim cấm.</sub> | 47 | 15 | 6 | `kv-marketing@kitviet`<br>`kitviet init marketing` | [Hướng dẫn](marketing/HUONG-DAN.html) · [README](marketing/README.md) |
+| **Bán hàng online - Thương mại điện tử**<br><sub>Lên sản phẩm chuẩn sàn, tính giá không lỗ, chăm khách không hứa quá - bằng tiếng Việt, theo đúng cách shop Việt đang bán.</sub> | 40 | 14 | 5 | `kv-ban-hang-online@kitviet`<br>`kitviet init ban-hang-online` | [Hướng dẫn](ban-hang-online/HUONG-DAN.html) · [README](ban-hang-online/README.md) |
 | **Kinh doanh B2B - Chăm sóc khách hàng**<br><sub>Chốt deal nhanh hơn mà không hứa thứ chưa được duyệt.</sub> | 33 | 14 | 5 | `kv-kinh-doanh@kitviet`<br>`kitviet init kinh-doanh` | [Hướng dẫn](kinh-doanh/HUONG-DAN.html) · [README](kinh-doanh/README.md) |
 | **Giáo viên - Giảng viên - Đào tạo**<br><sub>Bớt giấy tờ, thêm thời gian cho học trò - giáo án, đề, nhận xét đúng chuẩn mà không lộ dữ liệu của trẻ.</sub> | 50 | 15 | 6 | `kv-giao-duc@kitviet`<br>`kitviet init giao-duc` | [Hướng dẫn](giao-duc/HUONG-DAN.html) · [README](giao-duc/README.md) |
 | **Xây dựng - Kỹ sư công trường**<br><sub>Hồ sơ công trường đúng sự thật, khối lượng có công thức, an toàn không bị bỏ sót.</sub> | 43 | 13 | 7 | `kv-xay-dung@kitviet`<br>`kitviet init xay-dung` | [Hướng dẫn](xay-dung/HUONG-DAN.html) · [README](xay-dung/README.md) |
@@ -131,7 +131,7 @@ kitviet uninstall             # gỡ khỏi mọi nền tảng đã cài
 kitviet uninstall --ai cursor
 ```
 
-Muốn dùng đúng một phiên bản: `npx github:mochistudio-vn/kitviet#v1.6.0 init ...`.
+Muốn dùng đúng một phiên bản: `npx github:mochistudio-vn/kitviet#v1.7.0 init ...`.
 
 ### Cách 3: Cài thủ công
 
